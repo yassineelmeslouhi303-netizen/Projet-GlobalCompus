@@ -1,13 +1,104 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+:root {
+  --gc-navy: #0f2557;
+  --gc-navy-dark: #0b1b40;
+  --gc-blue: #2563b8;
+  --gc-yellow: #f5c518;
+  --gc-yellow-hover: #e0b30f;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  margin: 0;
+}
+
+/* Hauteur totale de la page */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.text-gc-yellow {
+  color: var(--gc-yellow) !important;
+}
+
+/* ===== Boutons jaunes (Connexion + Rechercher) ===== */
+.btn-gc-yellow,
+.gc-navbar a.btn,
+.gc-search button[type="submit"] {
+  background-color: var(--gc-yellow) !important;
+  border: 1px solid var(--gc-yellow) !important;
+  color: #1a1a1a !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  padding: 8px 20px !important;
+  text-decoration: none;
+}
+
+.btn-gc-yellow:hover,
+.gc-navbar a.btn:hover,
+.gc-search button[type="submit"]:hover {
+  background-color: var(--gc-yellow-hover) !important;
+  border-color: var(--gc-yellow-hover) !important;
+  color: #1a1a1a !important;
+}
+
+/* ===== Navbar ===== */
+.gc-navbar {
+  background-color: var(--gc-navy-dark) !important;
+}
+.gc-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+.gc-navbar .nav-link:hover,
+.gc-navbar .nav-link.active {
+  color: var(--gc-yellow) !important;
+}
+
+/* ===== Section principale (hero) ===== */
+.gc-hero {
+  flex-grow: 1;
+  background: linear-gradient(135deg, var(--gc-navy-dark) 0%, var(--gc-navy) 50%, var(--gc-blue) 100%);
+  color: #fff;
+  min-height: 420px;
+}
+.gc-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  max-width: 560px;
+  line-height: 1.15;
+}
+.gc-subtitle {
+  max-width: 480px;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* ===== Barre de recherche ===== */
+.gc-search {
+  max-width: 760px;
+}
+.gc-search .form-select,
+.gc-search .form-control {
+  background-color: #f4f6fa;
+  border: 1px solid #e2e6ee;
+  font-size: 0.9rem;
+}
+
+/* ===== Statistiques ===== */
+.gc-stat-value {
+  font-size: 1.6rem;
+}
+.gc-stat-label {
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+
+/* ===== Pied de page ===== */
+.gc-footer {
+  background-color: var(--gc-navy-dark);
+  color: #fff;
+}
+main {
+  background: linear-gradient(135deg, #0b1b40 0%, #0f2557 50%, #2563b8 100%);
+  min-height: calc(100vh - 110px);
 }
