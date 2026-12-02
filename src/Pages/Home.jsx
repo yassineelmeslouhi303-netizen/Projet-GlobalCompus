@@ -3,8 +3,8 @@ import { useNavigate } from 'react-router-dom';
 import{pays as listpays}from '../DataPays';
 
 const stats = [
-  { valeur: '+1 200', label: 'établissements' },
-  { valeur: '45', label: 'pays' },
+  { valeur: '+26', label: 'établissements' },
+  { valeur: ' 12', label: 'pays' },
   { valeur: '+3 000', label: 'formations' },
   { valeur: '+300', label: 'bourses' },
 ];
