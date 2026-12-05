@@ -37,9 +37,9 @@ export default function Assistant() {
 
   return (
     <div className="container py-4" style={{ maxWidth: 700 }}>
-      <h2>Assistant GlobalCampus</h2>
+      <h2 style={{color:"white"}}>Assistant GlobalCampus</h2>
 
-      <div className="p-3 mb-3 border rounded" style={{ height: 350, overflowY: 'auto' }}>
+      <div className="p-3 mb-3 border rounded" style={{height: 350,overflowY: 'auto', backgroundColor:'white'}}>
         {messages.map((m, i) => (
           <div key={i} className={m.role === 'user' ? 'text-end mb-2' : 'mb-2'}>
             <span className={'d-inline-block p-2 rounded ' + (m.role === 'user' ? 'bg-primary text-white' : 'bg-light')}>
@@ -49,7 +49,6 @@ export default function Assistant() {
         ))}
         {chargement && <div className="text-muted">L'assistant écrit...</div>}
       </div>
-
       <form onSubmit={envoyer} className="d-flex gap-2">
         <input
           className="form-control"

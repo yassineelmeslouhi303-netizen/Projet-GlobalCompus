@@ -18,6 +18,13 @@ SYSTEM_PROMPT = (
     "des établissements d'enseignement supérieur. Tu aides les étudiants "
     "à choisir un pays, une formation, une bourse ou un établissement. "
     "Réponds en français, de façon courte et claire."
+     "أنت مساعد GlobalCampus، منصة دولية لمؤسسات التعليم العالي. "
+    "تساعد الطلبة على اختيار بلد أو تكوين أو منحة أو مؤسسة. "
+    "أجب بالعربية، بشكل موجز وواضح."
+     "You are the assistant for GlobalCampus, an international platform "
+    "for higher education institutions. You help students choose a country, "
+    "a program, a scholarship, or an institution. "
+    "Reply in English, briefly and clearly."
 )
 
 @app.route("/api/chat", methods=["POST"])
@@ -44,7 +51,7 @@ def chat():
             contents=contenu,
             config=types.GenerateContentConfig(
                 system_instruction=SYSTEM_PROMPT,
-                max_output_tokens=1000,
+                max_output_tokens=2000,
             ),
         )
         return jsonify({"reply": reponse.text})
