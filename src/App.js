@@ -3,6 +3,7 @@ import Navbar from './Accueil/Navbare';
 import Footer from './Accueil/Footer';
 import Home from './Pages/Home';
 import Assistant from './Pages/Assistant';
+import Campus from './Pages/Campus';
 
 
 export default function App() {
@@ -14,10 +15,12 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
          <Route path="/assistant" element={<Assistant />} />
+          <Route path="/vie-campus" element={<Campus />} />
         </Routes>
       </main>
       <Footer />
     </div>
   );
 }
+
 
