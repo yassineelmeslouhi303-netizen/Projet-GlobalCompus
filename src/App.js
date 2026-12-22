@@ -13,9 +13,13 @@ export default function App() {
       <main className="flex-grow-1 d-flex-column flex">
         <Routes>
           <Route path="/" element={<Home />} />
-         <Route path="/assistant" element={<Assistant />} />
         </Routes>
+        <Routes>
+          <Route path="/" element={<Assistant />} />
+        </Routes>
+        
       </main>
+      <Assistant />
       <Footer />
     </div>
   );
