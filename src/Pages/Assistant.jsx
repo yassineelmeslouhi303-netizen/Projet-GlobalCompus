@@ -1,5 +1,5 @@
 import { useState } from 'react';
-
+import MessageTexte from './MessageTexte';
 export default function Assistant() {
   const [messages, setMessages] = useState([]);
   const [texte, setTexte] = useState('');
@@ -43,7 +43,7 @@ export default function Assistant() {
         {messages.map((m, i) => (
           <div key={i} className={m.role === 'user' ? 'text-end mb-2' : 'mb-2'}>
             <span className={'d-inline-block p-2 rounded ' + (m.role === 'user' ? 'bg-primary text-white' : 'bg-light')}>
-              {m.content}
+              <MessageTexte texte={m.content} />
             </span>
           </div>
         ))}
