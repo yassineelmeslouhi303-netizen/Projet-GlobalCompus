@@ -5,8 +5,8 @@ import{pays as listpays}from '../DataPays';
 const stats = [
   { valeur: '+26', label: 'établissements' },
   { valeur: ' 12', label: 'pays' },
-  { valeur: '+3 000', label: 'formations' },
-  { valeur: '+300', label: 'bourses' },
+  { valeur: '+20', label: 'formations' },
+  { valeur: '+30', label: 'bourses' },
 ];
 
 export default function Home() {
